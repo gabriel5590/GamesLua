@@ -1,0 +1,16 @@
+=============
+TAREFAS FEITAS HOJE 
+=============
+--> otimizado draw do player e inimigo com 'estado'
+--> inimigo, player --> colisao esta pronto e  o inimigo segue o player
+--> 
+
+
+
+
+==========
+PARA AMANHA
+=========
+
+--> adicionar atacks em player e inimigo
+--> posicionar o oinimigo no mapa em um canto especifico e quando o player  chegar perto ele  comecar a seguir e dar atacks
